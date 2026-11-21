@@ -1,0 +1,12 @@
+category,reference_label,approx_gsm,approx_oz_per_sq_yd,conversion_basis,planning_notes
+cotton_canvas,6 oz planning tier,203,6.0,1 oz/yd^2 = 33.9057 g/m^2,Mathematical unit conversion for sourcing planning; confirm exact fabric grade and weave on pre-production sample.
+cotton_canvas,8 oz planning tier,271,8.0,1 oz/yd^2 = 33.9057 g/m^2,Mathematical unit conversion for sourcing planning; confirm exact fabric grade and weave on pre-production sample.
+cotton_canvas,10 oz planning tier,339,10.0,1 oz/yd^2 = 33.9057 g/m^2,Mathematical unit conversion for sourcing planning; confirm exact fabric grade and weave on pre-production sample.
+cotton_canvas,12 oz planning tier,407,12.0,1 oz/yd^2 = 33.9057 g/m^2,Mathematical unit conversion for sourcing planning; confirm exact fabric grade and weave on pre-production sample.
+cotton_canvas,14 oz planning tier,475,14.0,1 oz/yd^2 = 33.9057 g/m^2,Mathematical unit conversion for sourcing planning; confirm exact fabric grade and weave on pre-production sample.
+cotton_canvas,16 oz planning tier,542,16.0,1 oz/yd^2 = 33.9057 g/m^2,Mathematical unit conversion for sourcing planning; confirm exact fabric grade and weave on pre-production sample.
+pp_non_woven,70 gsm planning tier,70,2.06,1 g/m^2 = 0.02949 oz/yd^2,Mathematical unit conversion for B2B RFQ normalization; specify target gsm and finish in written enquiry.
+pp_non_woven,80 gsm planning tier,80,2.36,1 g/m^2 = 0.02949 oz/yd^2,Mathematical unit conversion for B2B RFQ normalization; specify target gsm and finish in written enquiry.
+pp_non_woven,90 gsm planning tier,90,2.65,1 g/m^2 = 0.02949 oz/yd^2,Mathematical unit conversion for B2B RFQ normalization; specify target gsm and finish in written enquiry.
+pp_non_woven,100 gsm planning tier,100,2.95,1 g/m^2 = 0.02949 oz/yd^2,Mathematical unit conversion for B2B RFQ normalization; specify target gsm and finish in written enquiry.
+pp_non_woven,120 gsm planning tier,120,3.54,1 g/m^2 = 0.02949 oz/yd^2,Mathematical unit conversion for B2B RFQ normalization; specify target gsm and finish in written enquiry.
