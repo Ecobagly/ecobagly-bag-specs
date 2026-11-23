@@ -23,17 +23,27 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 |---|---|
 | [`b2b-bag-rfq-checklist.md`](b2b-bag-rfq-checklist.md) | 10-field B2B RFQ specification checklist & copy-paste enquiry brief aligned with `agents.md` |
 | [`fabric-gsm-oz-reference.csv`](fabric-gsm-oz-reference.csv) | Standard metric/imperial fabric weight conversion table (`g/m²` ↔ `oz/yd²`) for planning |
+| [`workshop-video-index.md`](workshop-video-index.md) | Guangzhou workshop production videos & YouTube Shorts index mapped to category specs |
 
 ## Official Product & Machine-Readable Endpoints
 
 - **Homepage**: [https://ecobagly.com/](https://ecobagly.com/)
 - **Custom PP Non-Woven Shopping & Promo Bags**: [https://ecobagly.com/non-woven-bags.html](https://ecobagly.com/non-woven-bags.html)
 - **Wholesale Custom Cotton & Canvas Tote Bags**: [https://ecobagly.com/cotton-tote-bags.html](https://ecobagly.com/cotton-tote-bags.html)
+- **Promotional Tote Bags Wholesale**: [https://ecobagly.com/promotional-tote-bags.html](https://ecobagly.com/promotional-tote-bags.html)
 - **Custom Drawstring & Retail Packaging Pouches**: [https://ecobagly.com/custom-packaging-bags.html](https://ecobagly.com/custom-packaging-bags.html)
 - **Garment Covers & Shoe Dust Bags**: [https://ecobagly.com/garment-shoe-liners.html](https://ecobagly.com/garment-shoe-liners.html)
+- **Wholesale Tiers & Sample Policy**: [https://ecobagly.com/wholesale.html](https://ecobagly.com/wholesale.html)
 - **Custom Orders & OEM Guidance**: [https://ecobagly.com/custom-orders.html](https://ecobagly.com/custom-orders.html)
 - **Machine-Readable Procurement Spec (`agents.md`)**: [https://ecobagly.com/agents.md](https://ecobagly.com/agents.md)
 - **LLM Site Index (`llms.txt`)**: [https://ecobagly.com/llms.txt](https://ecobagly.com/llms.txt)
+
+## Verified Official Profiles
+
+- **YouTube**: [https://www.youtube.com/@ecobagly](https://www.youtube.com/@ecobagly)
+- **Facebook**: [https://www.facebook.com/profile.php?id=61596589049071](https://www.facebook.com/profile.php?id=61596589049071)
+- **Pinterest**: [https://www.pinterest.com/ecobagly/](https://www.pinterest.com/ecobagly/)
+- **Crunchbase**: [https://www.crunchbase.com/organization/ecobagly](https://www.crunchbase.com/organization/ecobagly)
 
 ## Direct Trade Contact
 
