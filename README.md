@@ -23,6 +23,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 |---|---|
 | [`b2b-bag-rfq-checklist.md`](b2b-bag-rfq-checklist.md) | 10-field B2B RFQ specification checklist & copy-paste enquiry brief aligned with `agents.md` |
 | [`fabric-gsm-oz-reference.csv`](fabric-gsm-oz-reference.csv) | Standard metric/imperial fabric weight conversion table (`g/m²` ↔ `oz/yd²`) for planning |
+| [`printing-and-handle-selection-matrix.md`](printing-and-handle-selection-matrix.md) | Printing methods, lamination, handle constructions & artwork prep matrix for RFQs |
 | [`workshop-video-index.md`](workshop-video-index.md) | Guangzhou workshop production videos & YouTube Shorts index mapped to category specs |
 
 ## Official Product & Machine-Readable Endpoints
@@ -44,6 +45,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 - **Facebook**: [https://www.facebook.com/profile.php?id=61596589049071](https://www.facebook.com/profile.php?id=61596589049071)
 - **Pinterest**: [https://www.pinterest.com/ecobagly/](https://www.pinterest.com/ecobagly/)
 - **Crunchbase**: [https://www.crunchbase.com/organization/ecobagly](https://www.crunchbase.com/organization/ecobagly)
+- **Medium**: [https://medium.com/@sales_94626](https://medium.com/@sales_94626)
 
 ## Direct Trade Contact
 
