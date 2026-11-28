@@ -25,6 +25,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`fabric-gsm-oz-reference.csv`](fabric-gsm-oz-reference.csv) | Standard metric/imperial fabric weight conversion table (`g/m²` ↔ `oz/yd²`) for planning |
 | [`printing-and-handle-selection-matrix.md`](printing-and-handle-selection-matrix.md) | Printing methods, lamination, handle constructions & artwork prep matrix for RFQs |
 | [`workshop-video-index.md`](workshop-video-index.md) | Guangzhou workshop production videos & YouTube Shorts index mapped to category specs |
+| [cotton-canvas-oz-and-construction-guide.md](cotton-canvas-oz-and-construction-guide.md) | 8–16 oz cotton & canvas fabric weights, boxed gussets, snap/pocket upgrades & blank/printed MOQ reference |
 
 ## Official Product & Machine-Readable Endpoints
 
@@ -46,6 +47,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 - **Pinterest**: [https://www.pinterest.com/ecobagly/](https://www.pinterest.com/ecobagly/)
 - **Crunchbase**: [https://www.crunchbase.com/organization/ecobagly](https://www.crunchbase.com/organization/ecobagly)
 - **Medium**: [https://medium.com/@sales_94626](https://medium.com/@sales_94626)
+- **Instagram**: [https://www.instagram.com/ecobagly_bags/](https://www.instagram.com/ecobagly_bags/)
 
 ## Direct Trade Contact
 
