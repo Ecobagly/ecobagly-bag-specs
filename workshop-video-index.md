@@ -8,6 +8,10 @@ Production-floor video references from **EcoBagly** (**EcoBag Factory**), operat
 
 | Video | Format | Focus | Matching Category Endpoint |
 |---|---|---|---|
+| Custom Cotton & Canvas Tote Factory Walkthrough ([youtu.be/VmkBy739YXA](https://youtu.be/VmkBy739YXA)) | 0:46 voiced 16:9 tour | 8–16 oz cotton & canvas handle lockstitching, inner pocket & snap hardware options | [https://ecobagly.com/cotton-tote-bags.html](https://ecobagly.com/cotton-tote-bags.html) |
+| Custom Non-Woven Bag Spec Guide ([youtu.be/lcK6hWKeDVI](https://youtu.be/lcK6hWKeDVI)) | 0:48 16:9 guide | 80 vs 100 vs 120 GSM selection, handle options & BOPP lamination splits | [https://ecobagly.com/non-woven-bags.html](https://ecobagly.com/non-woven-bags.html) |
+| Cotton Canvas Tote Real Workshop Short ([youtube.com/shorts/RBuGvyNeWzA](https://www.youtube.com/shorts/RBuGvyNeWzA)) | 0:20 9:16 Short | Blank canvas strap stitching, contrast webbing & top snap batch finishing | [https://ecobagly.com/cotton-tote-bags.html](https://ecobagly.com/cotton-tote-bags.html) |
+| Non-Woven GSM & Handles Short ([youtube.com/shorts/Cwb26ss8oEI](https://youtube.com/shorts/Cwb26ss8oEI)) | 0:15 9:16 Short | 80 / 100 / 120 GSM non-woven buyer specification overview | [https://ecobagly.com/non-woven-bags.html](https://ecobagly.com/non-woven-bags.html) |
 | Factory Tour ([youtu.be/WG1mg7MZStA](https://youtu.be/WG1mg7MZStA)) | Horizontal tour | Guangzhou workshop & production overview | [https://ecobagly.com/](https://ecobagly.com/) |
 | Automated Blank Non-Woven Line ([youtube.com/watch?v=NDcwMpN58z0](https://www.youtube.com/watch?v=NDcwMpN58z0)) | 1:26 workshop clip | Unprinted 80–120 gsm non-woven tote bag production line | [https://ecobagly.com/non-woven-bags.html](https://ecobagly.com/non-woven-bags.html) |
 | Bulk Blank Cotton Tote Stacks ([youtube.com/watch?v=KneW4Sm3hBY](https://www.youtube.com/watch?v=KneW4Sm3hBY)) | 0:11 workshop clip | Unprinted cotton tote stacks queued for finishing/packing | [https://ecobagly.com/cotton-tote-bags.html](https://ecobagly.com/cotton-tote-bags.html) |
