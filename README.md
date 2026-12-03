@@ -27,6 +27,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`workshop-video-index.md`](workshop-video-index.md) | Guangzhou workshop production videos & YouTube Shorts index mapped to category specs |
 | [cotton-canvas-oz-and-construction-guide.md](cotton-canvas-oz-and-construction-guide.md) | 8–16 oz cotton & canvas fabric weights, boxed gussets, snap/pocket upgrades & blank/printed MOQ reference |
 | [`bag-aql-qc-inspection-checklist.md`](bag-aql-qc-inspection-checklist.md) | AQL 2.5 defect classes, 6-point pre-shipment QC specification worksheet & 5-line lot disposition record |
+| [`drawstring-pouch-dust-bag-and-garment-cover-spec.md`](drawstring-pouch-dust-bag-and-garment-cover-spec.md) | 12 drawstring pouch, jewellery bag, dust bag & zippered garment cover SKUs (`EBG-GB-01`–`07`, `EBG-LN-01`–`05`), plain non-woven cut pieces, `35 - 4 - 2 = 29 cm` sizing rule & RFQ briefs |
 
 ## Official Product & Machine-Readable Endpoints
 
@@ -39,6 +40,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 - **Wholesale Tiers & Sample Policy**: [https://ecobagly.com/wholesale.html](https://ecobagly.com/wholesale.html)
 - **Custom Orders & OEM Guidance**: [https://ecobagly.com/custom-orders.html](https://ecobagly.com/custom-orders.html)
 - **AQL 2.5 Bag QC Inspection Guide**: [https://ecobagly.com/blog-aql-inspection-bags.html](https://ecobagly.com/blog-aql-inspection-bags.html)
+- **Drawstring Pouch & Dust Bag Sizing Guide**: [https://ecobagly.com/blog-drawstring-pouch-dust-bag-guide.html](https://ecobagly.com/blog-drawstring-pouch-dust-bag-guide.html)
 - **Machine-Readable Procurement Spec (`agents.md`)**: [https://ecobagly.com/agents.md](https://ecobagly.com/agents.md)
 - **LLM Site Index (`llms.txt`)**: [https://ecobagly.com/llms.txt](https://ecobagly.com/llms.txt)
 
