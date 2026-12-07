@@ -29,6 +29,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`bag-aql-qc-inspection-checklist.md`](bag-aql-qc-inspection-checklist.md) | AQL 2.5 defect classes, 6-point pre-shipment QC specification worksheet & 5-line lot disposition record |
 | [`drawstring-pouch-dust-bag-and-garment-cover-spec.md`](drawstring-pouch-dust-bag-and-garment-cover-spec.md) | 12 drawstring pouch, jewellery bag, dust bag & zippered garment cover SKUs (`EBG-GB-01`–`07`, `EBG-LN-01`–`05`), plain non-woven cut pieces, `35 - 4 - 2 = 29 cm` sizing rule & RFQ briefs |
 | [`fabric-bag-manufacturer-nonwoven-vs-cotton-spec.md`](fabric-bag-manufacturer-nonwoven-vs-cotton-spec.md) | Fabric bag manufacturer & PP non-woven wholesale (`$0.07–$0.37`) vs. 8–16 oz cotton/canvas (`$1.19–$2.83`) FOB pricing & `F-29` handle construction spec |
+| [`jute-and-cotton-gift-tote-wholesale-spec.md`](jute-and-cotton-gift-tote-wholesale-spec.md) | Jute gift totes (`EBG-GB-05`–`07`, `$3.73–$7.22`) vs. 8–16 oz heavyweight cotton/canvas totes (`EBG-CT-01`–`08`, `$1.19–$2.83`) wholesale FOB pricing & sample QC rules |
 
 ## Official Product & Machine-Readable Endpoints
 
