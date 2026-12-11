@@ -30,6 +30,8 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`drawstring-pouch-dust-bag-and-garment-cover-spec.md`](drawstring-pouch-dust-bag-and-garment-cover-spec.md) | 12 drawstring pouch, jewellery bag, dust bag & zippered garment cover SKUs (`EBG-GB-01`–`07`, `EBG-LN-01`–`05`), plain non-woven cut pieces, `35 - 4 - 2 = 29 cm` sizing rule & RFQ briefs |
 | [`fabric-bag-manufacturer-nonwoven-vs-cotton-spec.md`](fabric-bag-manufacturer-nonwoven-vs-cotton-spec.md) | Fabric bag manufacturer & PP non-woven wholesale (`$0.07–$0.37`) vs. 8–16 oz cotton/canvas (`$1.19–$2.83`) FOB pricing & `F-29` handle construction spec |
 | [`jute-and-cotton-gift-tote-wholesale-spec.md`](jute-and-cotton-gift-tote-wholesale-spec.md) | Jute gift totes (`EBG-GB-05`–`07`, `$3.73–$7.22`) vs. 8–16 oz heavyweight cotton/canvas totes (`EBG-CT-01`–`08`, `$1.19–$2.83`) wholesale FOB pricing & sample QC rules |
+| [`cotton-canvas-280-vs-340-gsm-and-12oz-sampling-spec.md`](cotton-canvas-280-vs-340-gsm-and-12oz-sampling-spec.md) | Side-by-side `280 GSM` (`8 oz`) vs `340 GSM` (`10 oz`) vs `12 oz` / `16 oz` canvas comparison, 8 SKU tiers (`$1.19–$2.83`), short-handle A/B rule & `3–7 working day` sampling workflow |
+| [`laminated-non-woven-uk-1000pcs-and-fob-cif-ddp-spec.md`](laminated-non-woven-uk-1000pcs-and-fob-cif-ddp-spec.md) | 1,000-piece non-woven & BOPP laminated FOB unit tiers (`$0.11–$0.36` at 1k), `F-29` ultrasonic bonding rules & written route-specific `FOB Guangzhou` / `CIF` / `DDP` guide |
 
 ## Official Product & Machine-Readable Endpoints
 
