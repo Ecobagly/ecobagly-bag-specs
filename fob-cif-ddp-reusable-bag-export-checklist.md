@@ -30,7 +30,7 @@ Missing any of the variables below forces freight forwarders to pad volumetric a
 4. **Master Carton Packing Details** *(If You Have Warehouse Limits)*:
    - Standard bulk poly-bag + export master carton packing vs. custom inner polybags, barcode stickers, or strict pallet/carton weight limits (common for Amazon/retail DCs). See our [Carton Data & Freight Checklist](https://ecobagly.com/blog-bag-carton-data-freight-checklist.html).
 5. **Exact Destination & Unloading Access**:
-   - Full **city + postal code + country** (e.g., `34500 Béziers, France`, `London UK`, `Los Angeles US`, `Riyadh SA`, `Almaty KZ`), plus whether delivery goes to a commercial warehouse with loading dock, ground-floor restaurant/retail shop, or residential address.
+   - Full **city + postal code + country** (e.g., `Lyon FR`, `London UK`, `Los Angeles US`, `Riyadh SA`, `Almaty KZ`), plus whether delivery goes to a commercial warehouse with loading dock, ground-floor restaurant/retail shop, or residential address.
 6. **Target Timeline & Preferred Mode**:
    - Standard bulk production is **15–25 working days** after sample and artwork approval (confirmed per order schedule). State whether you need **ocean consolidation (`LCL`/`FCL`)**, **air freight**, or **express courier** on urgent partial batches.
 
