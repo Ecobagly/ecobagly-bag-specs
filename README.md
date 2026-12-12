@@ -32,6 +32,8 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`jute-and-cotton-gift-tote-wholesale-spec.md`](jute-and-cotton-gift-tote-wholesale-spec.md) | Jute gift totes (`EBG-GB-05`–`07`, `$3.73–$7.22`) vs. 8–16 oz heavyweight cotton/canvas totes (`EBG-CT-01`–`08`, `$1.19–$2.83`) wholesale FOB pricing & sample QC rules |
 | [`cotton-canvas-280-vs-340-gsm-and-12oz-sampling-spec.md`](cotton-canvas-280-vs-340-gsm-and-12oz-sampling-spec.md) | Side-by-side `280 GSM` (`8 oz`) vs `340 GSM` (`10 oz`) vs `12 oz` / `16 oz` canvas comparison, 8 SKU tiers (`$1.19–$2.83`), short-handle A/B rule & `3–7 working day` sampling workflow |
 | [`laminated-non-woven-uk-1000pcs-and-fob-cif-ddp-spec.md`](laminated-non-woven-uk-1000pcs-and-fob-cif-ddp-spec.md) | 1,000-piece non-woven & BOPP laminated FOB unit tiers (`$0.11–$0.36` at 1k), `F-29` ultrasonic bonding rules & written route-specific `FOB Guangzhou` / `CIF` / `DDP` guide |
+| [`dark-non-woven-white-underbase-screen-printing-spec.md`](dark-non-woven-white-underbase-screen-printing-spec.md) | White ink underbase screen printing on dark navy/black PP non-woven (`EBG-NW-01`–`07`), stock vs custom-dyed `MOQ 500` economics & `F-29` ultrasonic vs stitched distinction |
+| [`fob-cif-ddp-reusable-bag-export-checklist.md`](fob-cif-ddp-reusable-bag-export-checklist.md) | 6-input **FOB Guangzhou** / **CIF** / **DDP** export quoting checklist, carton CBM & broker tax verification rules, `XTransfer`/`PayPal` & sample/bulk timelines |
 
 ## Official Product & Machine-Readable Endpoints
 
