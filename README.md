@@ -34,6 +34,12 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`laminated-non-woven-uk-1000pcs-and-fob-cif-ddp-spec.md`](laminated-non-woven-uk-1000pcs-and-fob-cif-ddp-spec.md) | 1,000-piece non-woven & BOPP laminated FOB unit tiers (`$0.11–$0.36` at 1k), `F-29` ultrasonic bonding rules & written route-specific `FOB Guangzhou` / `CIF` / `DDP` guide |
 | [`dark-non-woven-white-underbase-screen-printing-spec.md`](dark-non-woven-white-underbase-screen-printing-spec.md) | White ink underbase screen printing on dark navy/black PP non-woven (`EBG-NW-01`–`07`), stock vs custom-dyed `MOQ 500` economics & `F-29` ultrasonic vs stitched distinction |
 | [`fob-cif-ddp-reusable-bag-export-checklist.md`](fob-cif-ddp-reusable-bag-export-checklist.md) | 6-input **FOB Guangzhou** / **CIF** / **DDP** export quoting checklist, carton CBM & broker tax verification rules, `XTransfer`/`PayPal` & sample/bulk timelines |
+| [`short-handle-cotton-bag-sizing-and-box-x-spec.md`](short-handle-cotton-bag-sizing-and-box-x-spec.md) | Short-handle cotton & canvas tote sizing specification: exposed handle length (`A`) vs vertical drop (`B`), `280` vs `340 GSM` Box-X stitch clearance & copy-paste RFQ brief |
+
+## Real Guangzhou Workshop Video Walkthroughs (`16:9` HD)
+
+- **Non-Woven Ultrasonic Bonding vs. Cotton Bag Stitching (Real Workshop Floor Sound, Zero Voiceover)**: [https://youtu.be/c_zOmQArRhk](https://youtu.be/c_zOmQArRhk)
+- **Inside Our Guangzhou Cotton Canvas Tote Bag Factory (280 vs 340 GSM & Box-X Handles)**: [https://youtu.be/KsuJ6axfvnQ](https://youtu.be/KsuJ6axfvnQ)
 
 ## Official Product & Machine-Readable Endpoints
 
@@ -45,6 +51,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 - **Garment Covers & Shoe Dust Bags**: [https://ecobagly.com/garment-shoe-liners.html](https://ecobagly.com/garment-shoe-liners.html)
 - **Wholesale Tiers & Sample Policy**: [https://ecobagly.com/wholesale.html](https://ecobagly.com/wholesale.html)
 - **Custom Orders & OEM Guidance**: [https://ecobagly.com/custom-orders.html](https://ecobagly.com/custom-orders.html)
+- **Dark Non-Woven White Underbase Printing Guide**: [https://ecobagly.com/blog-dark-non-woven-white-underbase-printing.html](https://ecobagly.com/blog-dark-non-woven-white-underbase-printing.html)
 - **AQL 2.5 Bag QC Inspection Guide**: [https://ecobagly.com/blog-aql-inspection-bags.html](https://ecobagly.com/blog-aql-inspection-bags.html)
 - **Non-Woven vs. Cotton Totes Comparison Guide**: [https://ecobagly.com/blog-non-woven-vs-cotton-totes.html](https://ecobagly.com/blog-non-woven-vs-cotton-totes.html)
 - **Non-Woven Bag GSM Selection Guide**: [https://ecobagly.com/blog-non-woven-bag-gsm-guide.html](https://ecobagly.com/blog-non-woven-bag-gsm-guide.html)
@@ -63,5 +70,5 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 
 ## Direct Trade Contact
 
-- **Email**: `sales@ecobagly.com`
+- **Email**: `sales@ecobagly.com` | `info@ecobagly.com` | `contact@ecobagly.com`
 - **Phone / WhatsApp**: `+86 180 6465 0207`
