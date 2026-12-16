@@ -35,6 +35,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`dark-non-woven-white-underbase-screen-printing-spec.md`](dark-non-woven-white-underbase-screen-printing-spec.md) | White ink underbase screen printing on dark navy/black PP non-woven (`EBG-NW-01`–`07`), stock vs custom-dyed `MOQ 500` economics & `F-29` ultrasonic vs stitched distinction |
 | [`fob-cif-ddp-reusable-bag-export-checklist.md`](fob-cif-ddp-reusable-bag-export-checklist.md) | 6-input **FOB Guangzhou** / **CIF** / **DDP** export quoting checklist, carton CBM & broker tax verification rules, `XTransfer`/`PayPal` & sample/bulk timelines |
 | [`short-handle-cotton-bag-sizing-and-box-x-spec.md`](short-handle-cotton-bag-sizing-and-box-x-spec.md) | Short-handle cotton & canvas tote sizing specification: exposed handle length (`A`) vs vertical drop (`B`), `280` vs `340 GSM` Box-X stitch clearance & copy-paste RFQ brief |
+| [`university-and-campus-bulk-cotton-tote-spec.md`](university-and-campus-bulk-cotton-tote-spec.md) | University & campus bookstore bulk cotton canvas tote spec (`280–340 GSM`, Box-X stitched handles, undated artwork rules, `MOQ 500`, academic lead-time & RFQ template) |
 
 ## Real Guangzhou Workshop Video Walkthroughs (`16:9` HD)
 
@@ -51,6 +52,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 - **Garment Covers & Shoe Dust Bags**: [https://ecobagly.com/garment-shoe-liners.html](https://ecobagly.com/garment-shoe-liners.html)
 - **Wholesale Tiers & Sample Policy**: [https://ecobagly.com/wholesale.html](https://ecobagly.com/wholesale.html)
 - **Custom Orders & OEM Guidance**: [https://ecobagly.com/custom-orders.html](https://ecobagly.com/custom-orders.html)
+- **Bulk Cotton Tote Bags for Universities**: [https://ecobagly.com/blog-bulk-cotton-tote-bags-university.html](https://ecobagly.com/blog-bulk-cotton-tote-bags-university.html)
 - **Dark Non-Woven White Underbase Printing Guide**: [https://ecobagly.com/blog-dark-non-woven-white-underbase-printing.html](https://ecobagly.com/blog-dark-non-woven-white-underbase-printing.html)
 - **AQL 2.5 Bag QC Inspection Guide**: [https://ecobagly.com/blog-aql-inspection-bags.html](https://ecobagly.com/blog-aql-inspection-bags.html)
 - **Non-Woven vs. Cotton Totes Comparison Guide**: [https://ecobagly.com/blog-non-woven-vs-cotton-totes.html](https://ecobagly.com/blog-non-woven-vs-cotton-totes.html)
