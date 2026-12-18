@@ -36,11 +36,13 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`fob-cif-ddp-reusable-bag-export-checklist.md`](fob-cif-ddp-reusable-bag-export-checklist.md) | 6-input **FOB Guangzhou** / **CIF** / **DDP** export quoting checklist, carton CBM & broker tax verification rules, `XTransfer`/`PayPal` & sample/bulk timelines |
 | [`short-handle-cotton-bag-sizing-and-box-x-spec.md`](short-handle-cotton-bag-sizing-and-box-x-spec.md) | Short-handle cotton & canvas tote sizing specification: exposed handle length (`A`) vs vertical drop (`B`), `280` vs `340 GSM` Box-X stitch clearance & copy-paste RFQ brief |
 | [`university-and-campus-bulk-cotton-tote-spec.md`](university-and-campus-bulk-cotton-tote-spec.md) | University & campus bookstore bulk cotton canvas tote spec (`280–340 GSM`, Box-X stitched handles, undated artwork rules, `MOQ 500`, academic lead-time & RFQ template) |
+| [`eu-ddp-fob-cif-reusable-bag-shipping-spec.md`](eu-ddp-fob-cif-reusable-bag-shipping-spec.md) | EU DDP vs. FOB Guangzhou vs. CIF port export & freight quoting spec: 6-input landed-quote matrix, EORI/VAT commercial invoice considerations, carton CBM sensitivity & RFQ template |
 
-## Real Guangzhou Workshop Video Walkthroughs (`16:9` HD)
+## Real Guangzhou Workshop Video Walkthroughs (`16:9` HD & `9:16` Ambient Shorts)
 
-- **Non-Woven Ultrasonic Bonding vs. Cotton Bag Stitching (Real Workshop Floor Sound, Zero Voiceover)**: [https://youtu.be/c_zOmQArRhk](https://youtu.be/c_zOmQArRhk)
-- **Inside Our Guangzhou Cotton Canvas Tote Bag Factory (280 vs 340 GSM & Box-X Handles)**: [https://youtu.be/KsuJ6axfvnQ](https://youtu.be/KsuJ6axfvnQ)
+- **Non-Woven Ultrasonic Bonding vs. Cotton Bag Stitching (`16:9` HD, Natural Workshop Audio)**: [https://youtu.be/c_zOmQArRhk](https://youtu.be/c_zOmQArRhk)
+- **Inside Our Guangzhou Cotton Canvas Tote Bag Factory (`16:9` HD, 280 vs 340 GSM & Box-X Handles)**: [https://youtu.be/KsuJ6axfvnQ](https://youtu.be/KsuJ6axfvnQ)
+- **Inside Our Guangzhou Bag Line: Ultrasonic Non-Woven & Lockstitch Cotton Totes (`9:16` Ambient Short)**: [https://youtube.com/shorts/xAq4rg6O2rM](https://youtube.com/shorts/xAq4rg6O2rM)
 
 ## Official Product & Machine-Readable Endpoints
 
@@ -52,6 +54,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 - **Garment Covers & Shoe Dust Bags**: [https://ecobagly.com/garment-shoe-liners.html](https://ecobagly.com/garment-shoe-liners.html)
 - **Wholesale Tiers & Sample Policy**: [https://ecobagly.com/wholesale.html](https://ecobagly.com/wholesale.html)
 - **Custom Orders & OEM Guidance**: [https://ecobagly.com/custom-orders.html](https://ecobagly.com/custom-orders.html)
+- **Blank Bags for Printers & Distributors**: [https://ecobagly.com/blog-blank-bags-for-printers-distributors.html](https://ecobagly.com/blog-blank-bags-for-printers-distributors.html)
 - **Bulk Cotton Tote Bags for Universities**: [https://ecobagly.com/blog-bulk-cotton-tote-bags-university.html](https://ecobagly.com/blog-bulk-cotton-tote-bags-university.html)
 - **Dark Non-Woven White Underbase Printing Guide**: [https://ecobagly.com/blog-dark-non-woven-white-underbase-printing.html](https://ecobagly.com/blog-dark-non-woven-white-underbase-printing.html)
 - **AQL 2.5 Bag QC Inspection Guide**: [https://ecobagly.com/blog-aql-inspection-bags.html](https://ecobagly.com/blog-aql-inspection-bags.html)
