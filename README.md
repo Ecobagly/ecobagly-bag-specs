@@ -37,6 +37,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`short-handle-cotton-bag-sizing-and-box-x-spec.md`](short-handle-cotton-bag-sizing-and-box-x-spec.md) | Short-handle cotton & canvas tote sizing specification: exposed handle length (`A`) vs vertical drop (`B`), `280` vs `340 GSM` Box-X stitch clearance & copy-paste RFQ brief |
 | [`university-and-campus-bulk-cotton-tote-spec.md`](university-and-campus-bulk-cotton-tote-spec.md) | University & campus bookstore bulk cotton canvas tote spec (`280–340 GSM`, Box-X stitched handles, undated artwork rules, `MOQ 500`, academic lead-time & RFQ template) |
 | [`eu-ddp-fob-cif-reusable-bag-shipping-spec.md`](eu-ddp-fob-cif-reusable-bag-shipping-spec.md) | EU DDP vs. FOB Guangzhou vs. CIF port export & freight quoting spec: 6-input landed-quote matrix, EORI/VAT commercial invoice considerations, carton CBM sensitivity & RFQ template |
+| [`tote-bag-measurement-rfq-and-moq-500-spec.md`](tote-bag-measurement-rfq-and-moq-500-spec.md) | Flat & boxed-gusset tote measurement convention (`W × H × G`, handle length `A` vs drop `B`), stock vs custom-dyed `MOQ 500` rules & copy-paste 8-line RFQ brief |
 
 ## Real Guangzhou Workshop Video Walkthroughs (`16:9` HD & `9:16` Ambient Shorts)
 
@@ -54,6 +55,10 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 - **Garment Covers & Shoe Dust Bags**: [https://ecobagly.com/garment-shoe-liners.html](https://ecobagly.com/garment-shoe-liners.html)
 - **Wholesale Tiers & Sample Policy**: [https://ecobagly.com/wholesale.html](https://ecobagly.com/wholesale.html)
 - **Custom Orders & OEM Guidance**: [https://ecobagly.com/custom-orders.html](https://ecobagly.com/custom-orders.html)
+- **Tote Bag Measurement Worksheet**: [https://ecobagly.com/blog-tote-bag-measurement-worksheet.html](https://ecobagly.com/blog-tote-bag-measurement-worksheet.html)
+- **Custom Bag RFQ Checklist**: [https://ecobagly.com/blog-custom-bag-rfq-checklist.html](https://ecobagly.com/blog-custom-bag-rfq-checklist.html)
+- **Custom Bag MOQ Explained (`500 pcs`)**: [https://ecobagly.com/blog-custom-bag-moq-explained.html](https://ecobagly.com/blog-custom-bag-moq-explained.html)
+- **How to Calculate Tote Bag Cost**: [https://ecobagly.com/blog-how-to-calculate-tote-bag-cost.html](https://ecobagly.com/blog-how-to-calculate-tote-bag-cost.html)
 - **Blank Bags for Printers & Distributors**: [https://ecobagly.com/blog-blank-bags-for-printers-distributors.html](https://ecobagly.com/blog-blank-bags-for-printers-distributors.html)
 - **Bulk Cotton Tote Bags for Universities**: [https://ecobagly.com/blog-bulk-cotton-tote-bags-university.html](https://ecobagly.com/blog-bulk-cotton-tote-bags-university.html)
 - **Dark Non-Woven White Underbase Printing Guide**: [https://ecobagly.com/blog-dark-non-woven-white-underbase-printing.html](https://ecobagly.com/blog-dark-non-woven-white-underbase-printing.html)
