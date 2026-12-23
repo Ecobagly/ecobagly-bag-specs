@@ -38,6 +38,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`university-and-campus-bulk-cotton-tote-spec.md`](university-and-campus-bulk-cotton-tote-spec.md) | University & campus bookstore bulk cotton canvas tote spec (`280–340 GSM`, Box-X stitched handles, undated artwork rules, `MOQ 500`, academic lead-time & RFQ template) |
 | [`eu-ddp-fob-cif-reusable-bag-shipping-spec.md`](eu-ddp-fob-cif-reusable-bag-shipping-spec.md) | EU DDP vs. FOB Guangzhou vs. CIF port export & freight quoting spec: 6-input landed-quote matrix, EORI/VAT commercial invoice considerations, carton CBM sensitivity & RFQ template |
 | [`tote-bag-measurement-rfq-and-moq-500-spec.md`](tote-bag-measurement-rfq-and-moq-500-spec.md) | Flat & boxed-gusset tote measurement convention (`W × H × G`, handle length `A` vs drop `B`), stock vs custom-dyed `MOQ 500` rules & copy-paste 8-line RFQ brief |
+| [`repeat-order-version-control-and-pre-shipment-packing-spec.md`](repeat-order-version-control-and-pre-shipment-packing-spec.md) | 7-field repeat-order specification lock, 3-column PO revision log & AQL 2.5 pre-shipment export carton verification checklist |
 
 ## Real Guangzhou Workshop Video Walkthroughs (`16:9` HD & `9:16` Ambient Shorts)
 
@@ -55,6 +56,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 - **Garment Covers & Shoe Dust Bags**: [https://ecobagly.com/garment-shoe-liners.html](https://ecobagly.com/garment-shoe-liners.html)
 - **Wholesale Tiers & Sample Policy**: [https://ecobagly.com/wholesale.html](https://ecobagly.com/wholesale.html)
 - **Custom Orders & OEM Guidance**: [https://ecobagly.com/custom-orders.html](https://ecobagly.com/custom-orders.html)
+- **Custom Bag Repeat-Order Buyer Checklist**: [https://ecobagly.com/blog-custom-bag-repeat-order-checklist.html](https://ecobagly.com/blog-custom-bag-repeat-order-checklist.html)
 - **Tote Bag Measurement Worksheet**: [https://ecobagly.com/blog-tote-bag-measurement-worksheet.html](https://ecobagly.com/blog-tote-bag-measurement-worksheet.html)
 - **Custom Bag RFQ Checklist**: [https://ecobagly.com/blog-custom-bag-rfq-checklist.html](https://ecobagly.com/blog-custom-bag-rfq-checklist.html)
 - **Custom Bag MOQ Explained (`500 pcs`)**: [https://ecobagly.com/blog-custom-bag-moq-explained.html](https://ecobagly.com/blog-custom-bag-moq-explained.html)
