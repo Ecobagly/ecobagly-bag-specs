@@ -14,6 +14,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 - **Workshop & Team Reference**: 8,000 m² workshop, 120+ staff, 800,000 pcs/month capacity reference (available production slots confirmed per order)
 - **MOQ Baseline**: 500 pcs per style, colour, and size
 - **Working Sample Lead Time**: 3–7 working days after spec and artwork confirmation
+- **Cut-and-Sew Practical Tolerance**: ±0.5 cm (verified on approved golden sample; AQL 2.5 pre-shipment checks)
 - **Enquiry Response**: Normal enquiries replied within 1 business day; detailed quotation follows spec review
 - **Accepted Payment After Quote Confirmation**: XTransfer, PayPal
 
@@ -39,16 +40,21 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`eu-ddp-fob-cif-reusable-bag-shipping-spec.md`](eu-ddp-fob-cif-reusable-bag-shipping-spec.md) | EU DDP vs. FOB Guangzhou vs. CIF port export & freight quoting spec: 6-input landed-quote matrix, EORI/VAT commercial invoice considerations, carton CBM sensitivity & RFQ template |
 | [`tote-bag-measurement-rfq-and-moq-500-spec.md`](tote-bag-measurement-rfq-and-moq-500-spec.md) | Flat & boxed-gusset tote measurement convention (`W × H × G`, handle length `A` vs drop `B`), stock vs custom-dyed `MOQ 500` rules & copy-paste 8-line RFQ brief |
 | [`repeat-order-version-control-and-pre-shipment-packing-spec.md`](repeat-order-version-control-and-pre-shipment-packing-spec.md) | 7-field repeat-order specification lock, 3-column PO revision log & AQL 2.5 pre-shipment export carton verification checklist |
+| [`eu-uk-eori-ddp-and-china-bag-import-qc-spec.md`](eu-uk-eori-ddp-and-china-bag-import-qc-spec.md) | EU/UK EORI & VAT import checklist, FOB vs. CIF vs. route-specific DDP comparison, `±0.5 cm` cut-and-sew tolerance & 7-line overseas import RFQ brief |
 
 ## Real Guangzhou Workshop Video Walkthroughs (`16:9` HD & `9:16` Ambient Shorts)
 
+- **Custom Reusable Bag QC, Box-X Stitching & Export Packing (`16:9` HD, Natural Workshop Audio)**: [https://youtu.be/l-oULG2-aYI](https://youtu.be/l-oULG2-aYI)
 - **Non-Woven Ultrasonic Bonding vs. Cotton Bag Stitching (`16:9` HD, Natural Workshop Audio)**: [https://youtu.be/c_zOmQArRhk](https://youtu.be/c_zOmQArRhk)
 - **Inside Our Guangzhou Cotton Canvas Tote Bag Factory (`16:9` HD, 280 vs 340 GSM & Box-X Handles)**: [https://youtu.be/KsuJ6axfvnQ](https://youtu.be/KsuJ6axfvnQ)
+- **Ultrasonic Non-Woven Stacking & Cotton Canvas Lockstitching (`9:16` Ambient Short)**: [https://www.youtube.com/shorts/ogEdJ1ArhT0](https://www.youtube.com/shorts/ogEdJ1ArhT0)
 - **Inside Our Guangzhou Bag Line: Ultrasonic Non-Woven & Lockstitch Cotton Totes (`9:16` Ambient Short)**: [https://youtube.com/shorts/xAq4rg6O2rM](https://youtube.com/shorts/xAq4rg6O2rM)
 
 ## Official Product & Machine-Readable Endpoints
 
 - **Homepage**: [https://ecobagly.com/](https://ecobagly.com/)
+- **About Our Guangzhou Factory**: [https://ecobagly.com/about.html](https://ecobagly.com/about.html)
+- **Markets We Supply Worldwide**: [https://ecobagly.com/markets.html](https://ecobagly.com/markets.html)
 - **Custom PP Non-Woven Shopping & Promo Bags**: [https://ecobagly.com/non-woven-bags.html](https://ecobagly.com/non-woven-bags.html)
 - **Wholesale Custom Cotton & Canvas Tote Bags**: [https://ecobagly.com/cotton-tote-bags.html](https://ecobagly.com/cotton-tote-bags.html)
 - **Promotional Tote Bags Wholesale**: [https://ecobagly.com/promotional-tote-bags.html](https://ecobagly.com/promotional-tote-bags.html)
@@ -56,6 +62,8 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 - **Garment Covers & Shoe Dust Bags**: [https://ecobagly.com/garment-shoe-liners.html](https://ecobagly.com/garment-shoe-liners.html)
 - **Wholesale Tiers & Sample Policy**: [https://ecobagly.com/wholesale.html](https://ecobagly.com/wholesale.html)
 - **Custom Orders & OEM Guidance**: [https://ecobagly.com/custom-orders.html](https://ecobagly.com/custom-orders.html)
+- **FOB vs. CIF vs. EU/UK DDP Shipping Guide**: [https://ecobagly.com/blog-fob-vs-cif-vs-ddp-bags.html](https://ecobagly.com/blog-fob-vs-cif-vs-ddp-bags.html)
+- **How to Import Custom Bags from China**: [https://ecobagly.com/blog-how-to-import-bags-from-china.html](https://ecobagly.com/blog-how-to-import-bags-from-china.html)
 - **Custom Bag Repeat-Order Buyer Checklist**: [https://ecobagly.com/blog-custom-bag-repeat-order-checklist.html](https://ecobagly.com/blog-custom-bag-repeat-order-checklist.html)
 - **Tote Bag Measurement Worksheet**: [https://ecobagly.com/blog-tote-bag-measurement-worksheet.html](https://ecobagly.com/blog-tote-bag-measurement-worksheet.html)
 - **Custom Bag RFQ Checklist**: [https://ecobagly.com/blog-custom-bag-rfq-checklist.html](https://ecobagly.com/blog-custom-bag-rfq-checklist.html)
