@@ -41,6 +41,7 @@ Maintainable specification templates, textile unit conversions, and pre-quote RF
 | [`tote-bag-measurement-rfq-and-moq-500-spec.md`](tote-bag-measurement-rfq-and-moq-500-spec.md) | Flat & boxed-gusset tote measurement convention (`W × H × G`, handle length `A` vs drop `B`), stock vs custom-dyed `MOQ 500` rules & copy-paste 8-line RFQ brief |
 | [`repeat-order-version-control-and-pre-shipment-packing-spec.md`](repeat-order-version-control-and-pre-shipment-packing-spec.md) | 7-field repeat-order specification lock, 3-column PO revision log & AQL 2.5 pre-shipment export carton verification checklist |
 | [`eu-uk-eori-ddp-and-china-bag-import-qc-spec.md`](eu-uk-eori-ddp-and-china-bag-import-qc-spec.md) | EU/UK EORI & VAT import checklist, FOB vs. CIF vs. route-specific DDP comparison, `±0.5 cm` cut-and-sew tolerance & 7-line overseas import RFQ brief |
+| [`gcc-and-central-asia-reusable-bag-export-and-arabic-russian-spec.md`](gcc-and-central-asia-reusable-bag-export-and-arabic-russian-spec.md) | GCC (UAE, Saudi, Qatar, Kuwait) & Central Asia (Kazakhstan, Uzbekistan) export terms (`FOB`/`CIF`/`DDP`), carton CBM density, AR/RU/EN sourcing matrix & 6-field pre-production sign-off |
 
 ## Real Guangzhou Workshop Video Walkthroughs (`16:9` HD & `9:16` Ambient Shorts)
 
